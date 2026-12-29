@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-labelledby="t">
+<title id="t">Kashyap Dhola. I build apps and fix bugs in open source.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.n{font-size:68px;font-weight:700;letter-spacing:-2px;fill:#f0f6fc}
+.s{font-size:23px;fill:#9198a1}
+.l{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;font-size:14px;fill:#9198a1}
+.b{fill:none;stroke-width:2.5;stroke-linecap:round;stroke:#3d444d}
+.g{fill:none;stroke-width:2.5;stroke-linecap:round;stroke:#3fb950;stroke-dasharray:100;stroke-dashoffset:100;animation:grow 8.5s linear infinite both}
+.m{fill:#0d1117;stroke:#3d444d;stroke-width:2.5;animation:merge 8.5s linear infinite both}
+@keyframes grow{0%{stroke-dashoffset:100;stroke:#3fb950}20%{stroke-dashoffset:0;stroke:#3fb950}25%,88%{stroke-dashoffset:0;stroke:#ab7df8;opacity:1}96%,100%{stroke-dashoffset:0;stroke:#ab7df8;opacity:0}}
+@keyframes merge{0%,19%{fill:#0d1117;stroke:#3d444d}23%,88%{fill:#ab7df8;stroke:#ab7df8}96%,100%{fill:#0d1117;stroke:#3d444d}}
+@media (prefers-reduced-motion:reduce){.g{animation:none;stroke-dashoffset:0;stroke:#ab7df8}.m{animation:none;fill:#ab7df8;stroke:#ab7df8}}
+</style>
+<text class="n" x="22" y="82">Kashyap Dhola</text>
+<text class="s" x="26" y="124">I build apps and fix bugs in open source.</text>
+<path class="b" d="M26 262H806"/><text class="l" x="818" y="267">main</text>
+<path class="b" d="M40 262C74 262 60 206 98 206H192C230 206 216 262 250 262"/>
+<path class="b" d="M150 262C184 262 170 306 208 306H272C310 306 296 262 330 262"/>
+<path class="b" d="M290 262C324 262 310 206 348 206H412C450 206 436 262 470 262"/>
+<path class="b" d="M375 262C409 262 395 306 433 306H502C540 306 526 262 560 262"/>
+<path class="b" d="M505 262C539 262 525 206 563 206H672C710 206 696 262 730 262"/>
+<path class="b" d="M605 262C639 262 625 306 663 306H712C750 306 736 262 770 262"/>
+<path class="g" pathLength="100" style="animation-delay:0.00s" d="M40 262C74 262 60 206 98 206H192C230 206 216 262 250 262"/>
+<path class="g" pathLength="100" style="animation-delay:0.43s" d="M150 262C184 262 170 306 208 306H272C310 306 296 262 330 262"/>
+<path class="g" pathLength="100" style="animation-delay:0.87s" d="M290 262C324 262 310 206 348 206H412C450 206 436 262 470 262"/>
+<path class="g" pathLength="100" style="animation-delay:1.30s" d="M375 262C409 262 395 306 433 306H502C540 306 526 262 560 262"/>
+<path class="g" pathLength="100" style="animation-delay:1.73s" d="M505 262C539 262 525 206 563 206H672C710 206 696 262 730 262"/>
+<path class="g" pathLength="100" style="animation-delay:2.17s" d="M605 262C639 262 625 306 663 306H712C750 306 736 262 770 262"/>
+<circle class="m" style="animation-delay:0.00s" cx="250" cy="262" r="6.5"/>
+<text class="l" text-anchor="middle" x="145" y="196">FreshRSS</text>
+<circle class="m" style="animation-delay:0.43s" cx="330" cy="262" r="6.5"/>
+<text class="l" text-anchor="middle" x="240" y="326">tear</text>
+<circle class="m" style="animation-delay:0.87s" cx="470" cy="262" r="6.5"/>
+<text class="l" text-anchor="middle" x="380" y="196">mycli</text>
+<circle class="m" style="animation-delay:1.30s" cx="560" cy="262" r="6.5"/>
+<text class="l" text-anchor="middle" x="468" y="326">Lychee</text>
+<circle class="m" style="animation-delay:1.73s" cx="730" cy="262" r="6.5"/>
+<text class="l" text-anchor="middle" x="618" y="196">supabase-flutter</text>
+<circle class="m" style="animation-delay:2.17s" cx="770" cy="262" r="6.5"/>
+<text class="l" text-anchor="middle" x="688" y="326">fq</text>
+</svg>
